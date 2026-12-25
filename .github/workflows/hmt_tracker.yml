@@ -1,9 +1,11 @@
+
 name: HMT Tracker
+
 run-name: HMT Tracker | ${{ github.event_name }} | ${{ inputs.mode || 'scan' }}
 
 on:
   schedule:
-    # Every 15 minutes, 24 hours a day (IST)
+    # Every 15 minutes, 24 hours a day
     - cron: '*/15 * * * *'
 
   workflow_dispatch:
@@ -26,22 +28,28 @@ concurrency:
 
 jobs:
   monitor:
-    # Private Actions usage is limited. Explicitly opt in after setup/budget review.
-    if: github.event_name == 'workflow_dispatch' || vars.HMT_SCHEDULE_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 12
+
     permissions:
       contents: write
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
         with:
           persist-credentials: true
-      - uses: actions/setup-python@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: pip
+
       - name: Install runtime dependencies
-        run: python -m pip install --disable-pip-version-check -r requirements.txt
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+
       - name: Run tracker
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -50,25 +58,33 @@ jobs:
           TRACKER_EVENT: ${{ github.event_name }}
         shell: bash
         run: |
-          # Skip delayed scheduled runs that reach this step outside the window.
-          # Manual runs remain available at any time.
-          if [[ "$TRACKER_EVENT" == "schedule" ]]; then
-            IST_HOUR="$(TZ=Asia/Kolkata date +%H)"
-            if (( 10#$IST_HOUR < 10 || 10#$IST_HOUR >= 22 )); then
-              echo "Outside 10:00-22:00 IST; skipping this scheduled scan."
-              exit 0
-            fi
-          fi
+          echo "HMT Tracker started"
+          echo "Event: $TRACKER_EVENT"
+          echo "Mode: $TRACKER_MODE"
+          echo "Time (IST): $(TZ=Asia/Kolkata date)"
+
           case "$TRACKER_MODE" in
-            test-notification) python tracker.py test-notification ;;
-            dry-run) python tracker.py scan --git-state --dry-run ;;
-            scan) python tracker.py scan --git-state ;;
-            *) exit 2 ;;
+            test-notification)
+              python tracker.py test-notification
+              ;;
+            dry-run)
+              python tracker.py scan --git-state --dry-run
+              ;;
+            scan)
+              python tracker.py scan --git-state
+              ;;
+            *)
+              echo "Invalid tracker mode"
+              exit 2
+              ;;
           esac
+
       - name: Show stock report
         if: always()
         shell: bash
         run: |
           if [ -f stock-report.md ]; then
             cat stock-report.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "No stock report generated." >> "$GITHUB_STEP_SUMMARY"
           fi
