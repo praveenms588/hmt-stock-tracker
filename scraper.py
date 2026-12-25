@@ -21,32 +21,76 @@ class ScrapeError(RuntimeError):
     pass
 
 
+
 def parse_catalogue(html):
     soup = BeautifulSoup(html, 'html.parser')
+
     if not soup.select_one('.all_watches'):
-        raise ScrapeError('Catalogue wrapper missing; markup changed or incomplete response.')
+        raise ScrapeError(
+            'Catalogue wrapper missing; markup changed or incomplete response.'
+        )
+
     cards = soup.select('.bc_p_item')
+
     if not cards:
-        raise ScrapeError('Empty catalogue; refusing to reset baseline.')
+        raise ScrapeError(
+            'Empty catalogue; refusing to reset baseline.'
+        )
+
     products = {}
+
     for card in cards:
         link = card.select_one('a.bc_p_name[href]')
         ids = set()
+
         for control in card.select('[onclick]'):
-            match = re.search(r'\b(?:notifyMe|getProductDetails|getCompareProduct|add_cart)\(\s*[\'"]?(\d+)', control['onclick'])
+            match = re.search(
+                r'\b(?:notifyMe|getProductDetails|getCompareProduct|add_cart)\(\s*[\'"]?(\d+)',
+                control['onclick']
+            )
+
             if match:
                 ids.add(match.group(1))
+
         if not link or len(ids) != 1:
-            raise ScrapeError('Product card missing a unique numeric ID or purchase link.')
+            raise ScrapeError(
+                'Product card missing a unique numeric ID or purchase link.'
+            )
+
         key = ids.pop()
         url = urljoin(BASE, link['href'])
-        if urlsplit(url).netloc != urlsplit(BASE).netloc or urlsplit(url).path != '/product-1180-hmt-mens-gandaberunda-jgss-01':
-            raise ScrapeError('Unexpected product link; adapter requires review.')
-        product = Product(id=key, name=link.get_text(' ', strip=True), url=url)
+
+        # Validate official HMT product URL
+        parsed_url = urlsplit(url)
+        base_url = urlsplit(BASE)
+
+        if (
+            parsed_url.scheme != 'https'
+            or parsed_url.netloc != base_url.netloc
+            or not re.fullmatch(
+                r'/product-\d+-[a-z0-9-]+/?',
+                parsed_url.path
+            )
+        ):
+            raise ScrapeError(
+                'Unexpected product link; adapter requires review.'
+            )
+
+        product = Product(
+            id=key,
+            name=link.get_text(' ', strip=True),
+            url=url
+        )
+
         if key in products and products[key].name != product.name:
-            raise ScrapeError('Conflicting duplicate product cards.')
+            raise ScrapeError(
+                'Conflicting duplicate product cards.'
+            )
+
         products[key] = product
+
     return products, bool(soup.select_one('#loadMoreBtnData'))
+
 
 
 def parse_detail(html, product):
