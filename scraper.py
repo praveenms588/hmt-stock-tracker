@@ -40,7 +40,7 @@ def parse_catalogue(html):
             raise ScrapeError('Product card missing a unique numeric ID or purchase link.')
         key = ids.pop()
         url = urljoin(BASE, link['href'])
-        if urlsplit(url).netloc != urlsplit(BASE).netloc or urlsplit(url).path != '/product_overview':
+        if urlsplit(url).netloc != urlsplit(BASE).netloc or urlsplit(url).path != '/product-1180-hmt-mens-gandaberunda-jgss-01':
             raise ScrapeError('Unexpected product link; adapter requires review.')
         product = Product(id=key, name=link.get_text(' ', strip=True), url=url)
         if key in products and products[key].name != product.name:
