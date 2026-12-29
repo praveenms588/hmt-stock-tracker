@@ -2083,192 +2083,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1276:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1276",
-        "name": "HMT Kohinoor Quartz B1 Light Blue Sunray (Black Strap)",
-        "url": "https://www.hmtwatches.in/product-1276-hmt-kohinoor-quartz-b1-light-blue-sunray-black-strap",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1275:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1275",
-        "name": "HMT Stellar DASL 06 P White",
-        "url": "https://www.hmtwatches.in/product-1275-hmt-stellar-dasl-06-p-white",
-        "price": "11299",
-        "status": "out_of_stock",
-        "sku": "DASL 06",
-        "movement": "Automatic",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1273:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1273",
-        "name": "HMT Kedar Premium GP Black",
-        "url": "https://www.hmtwatches.in/product-1273-hmt-kedar-premium-gp-black",
-        "price": "9299",
-        "status": "out_of_stock",
-        "sku": "Kedar Premium GP",
-        "movement": "Automatic",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1271:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1271",
-        "name": "HMT Kohinoor Quartz B1 Maroon (LBS)",
-        "url": "https://www.hmtwatches.in/product-1271-hmt-kohinoor-quartz-b1-maroon-lbs",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1270:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1270",
-        "name": "HMT Kohinoor Quartz B1 Yellow (LBS Strap)",
-        "url": "https://www.hmtwatches.in/product-1270-hmt-kohinoor-quartz-b1-yellow-lbs-strap",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1269:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1269",
-        "name": "HMT Kohinoor Quartz B1 Light Blue Sunray (LBS Strap)",
-        "url": "https://www.hmtwatches.in/product-1269-hmt-kohinoor-quartz-b1-light-blue-sunray-lbs-strap",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1268:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "highest",
-      "automatic": false,
-      "product": {
-        "id": "1268",
-        "name": "HMT Kohinoor Quartz B1 Maroon Black Strap",
-        "url": "https://www.hmtwatches.in/product-1268-hmt-kohinoor-quartz-b1-maroon-black-strap",
-        "price": "2799",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Quartz",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "1272:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T04:05:40+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1272",
-        "name": "HMT Himalaya Quartz Green- Black Strap",
-        "url": "https://www.hmtwatches.in/product-1272-hmt-himalaya-quartz-green-black-strap",
-        "price": "2699",
-        "status": "out_of_stock",
-        "sku": "Himalaya",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T04:05:40+05:30",
-        "last_seen": "2026-12-30T04:05:40+05:30",
-        "last_checked": "2026-12-30T04:05:40+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "408:0:new launch",
     "1261:0:new launch",
@@ -2281,7 +2096,15 @@
     "1267:0:new launch",
     "1266:0:new launch",
     "1265:0:new launch",
-    "524:0:new launch"
+    "524:0:new launch",
+    "1276:0:new launch",
+    "1275:0:new launch",
+    "1273:0:new launch",
+    "1271:0:new launch",
+    "1270:0:new launch",
+    "1269:0:new launch",
+    "1268:0:new launch",
+    "1272:0:new launch"
   ],
   "history": [
     {
