@@ -2131,31 +2131,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1278:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T23:34:25+05:30",
-      "priority": "highest",
-      "automatic": true,
-      "product": {
-        "id": "1278",
-        "name": "HMT Kohinoor Automatic Light Blue Matte",
-        "url": "https://www.hmtwatches.in/product-1278-hmt-kohinoor-automatic-light-blue-matte",
-        "price": "11199",
-        "status": "out_of_stock",
-        "sku": "Kohinoor Automatic",
-        "movement": "Automatic",
-        "first_seen": "2026-12-30T23:34:25+05:30",
-        "last_seen": "2026-12-30T23:34:25+05:30",
-        "last_checked": "2026-12-30T23:34:25+05:30",
-        "confirmed": "out_of_stock",
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "408:0:new launch",
     "1261:0:new launch",
@@ -2178,7 +2154,8 @@
     "1268:0:new launch",
     "1272:0:new launch",
     "1277:0:new launch",
-    "189:0:new launch"
+    "189:0:new launch",
+    "1278:0:new launch"
   ],
   "history": [
     {
