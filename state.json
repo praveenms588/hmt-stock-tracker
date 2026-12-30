@@ -2115,54 +2115,7 @@
       "removed": false
     }
   },
-  "pending": [
-    {
-      "id": "1277:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T16:11:25+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "1277",
-        "name": "HMT INOX IXGL 11 White (Black Strap)",
-        "url": "https://www.hmtwatches.in/product-1277-hmt-inox-ixgl-11-white-black-strap",
-        "price": "2899",
-        "status": "unknown",
-        "sku": "IXGL 11",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T16:11:25+05:30",
-        "last_seen": "2026-12-30T16:11:25+05:30",
-        "last_checked": "2026-12-30T16:11:25+05:30",
-        "confirmed": null,
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    },
-    {
-      "id": "189:0:new launch",
-      "type": "new launch",
-      "time": "2026-12-30T16:11:25+05:30",
-      "priority": "standard",
-      "automatic": false,
-      "product": {
-        "id": "189",
-        "name": "HMT INOX IXGS 11 White",
-        "url": "https://www.hmtwatches.in/product-189-hmt-inox-ixgs-11-white",
-        "price": "2899",
-        "status": "unknown",
-        "sku": "IXGS 11",
-        "movement": "Quartz",
-        "first_seen": "2026-12-30T16:11:25+05:30",
-        "last_seen": "2026-12-30T16:11:25+05:30",
-        "last_checked": "2026-12-30T16:11:25+05:30",
-        "confirmed": null,
-        "transition": 0,
-        "missing_scans": 0,
-        "removed": false
-      }
-    }
-  ],
+  "pending": [],
   "sent": [
     "408:0:new launch",
     "1261:0:new launch",
@@ -2183,7 +2136,9 @@
     "1270:0:new launch",
     "1269:0:new launch",
     "1268:0:new launch",
-    "1272:0:new launch"
+    "1272:0:new launch",
+    "1277:0:new launch",
+    "189:0:new launch"
   ],
   "history": [
     {
